@@ -2,27 +2,15 @@
 
 An AI-powered waypoint optimization service for drone missions using advanced algorithms including grid scanning, set cover optimization, and TSP path planning.
 
-## Table of Contents
-
-- [Features](#features)
-- [Algorithm Overview](#algorithm-overview)
-- [Installation](#installation)
-- [Quick Start](#quick-start)
-- [API Documentation](#api-documentation)
-- [TypeScript Integration](#typescript-integration)
-- [Parameters](#parameters)
-- [Project Structure](#project-structure)
-- [Development](#development)
-
 ## Features
 
-- 🎯 **Grid-based Candidate Generation**: Generates waypoint candidates using raster scanning algorithm
-- 📐 **Set Cover Optimization**: Reduces waypoint count while maintaining coverage using greedy set cover algorithm
-- 🗺️ **TSP Path Planning**: Optimizes waypoint sequence using Traveling Salesman Problem solver (OR-Tools)
-- 📷 **Camera Model Support**: Supports multiple camera modes (wide, medium_tele, tele) with accurate GSD calculation
-- ⚙️ **Configurable Parameters**: Adjustable overlap rates, flight height, gimbal pitch, and more
-- 🌐 **RESTful API**: Clean FastAPI-based REST interface
-- 📊 **Statistics**: Returns optimization statistics including reduction rate and coverage rate
+-  **Grid-based Candidate Generation**: Generates waypoint candidates using raster scanning algorithm
+-  **Set Cover Optimization**: Reduces waypoint count while maintaining coverage using greedy set cover algorithm
+-  **TSP Path Planning**: Optimizes waypoint sequence using Traveling Salesman Problem solver (OR-Tools)
+-  **Camera Model Support**: Supports multiple camera modes (wide, medium_tele, tele) with accurate GSD calculation
+-  **Configurable Parameters**: Adjustable overlap rates, flight height, gimbal pitch, and more
+-  **RESTful API**: Clean FastAPI-based REST interface
+-  **Statistics**: Returns optimization statistics including reduction rate and coverage rate
 
 ## Algorithm Overview
 
